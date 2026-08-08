@@ -1,2 +1,3 @@
 Name=Sai kiran
 Reg No=192525044
+class;602
